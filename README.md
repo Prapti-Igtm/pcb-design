@@ -3,11 +3,10 @@
 Ever wondered how a 555 timer IC worked? Here you have it! A 555 IC, made entirely with THT transistors.
 
 ## Schematic
-![](assets/schematic.png)
+![](shm.png)
 
 ## PCB
-![](assets/pcb-front.png)
-![](assets/pcb-back.png)
+![]()
 ![](assets/render.png)
 
 ## Features
