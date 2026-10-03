@@ -1,20 +1,14 @@
-# Open555
-
-Ever wondered how a 555 timer IC worked? Here you have it! A 555 IC, made entirely with THT transistors.
+# Cool_PCB
+this pcb powers,and cools light-emmiting diodes to convert electrical energy into efficient,reliable illuminations
 
 ## Schematic
 ![](shm.png)
 
 ## PCB
-![]()
-![](assets/render.png)
+![](PCB_2.png)
+![](3dvieww.png)
+![](3d_view.png)
 
-## Features
-- Low power design! 3V operating voltage
-- On board square wave generator
-- Selectable features through solder bridges
-- A Schematic on the back side!
-- Super cute cats on the front side - Kudos to [@acornitum](https://github.com/acornitum)
 
 ## How to build
 Just order the PCB & components, open up the KiCAD file and build it accordingly.
@@ -28,6 +22,5 @@ Just order the PCB & components, open up the KiCAD file and build it accordingly
 
 
 
-Made by `@Cyao` on slack :D
-
+Made by me
 Made as a part of http://solder.hackclub.com/!
